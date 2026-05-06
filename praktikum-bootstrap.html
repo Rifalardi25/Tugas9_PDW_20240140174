@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Praktikum Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Dropdown</a></li>
+        <li class="nav-item"><a class="nav-link disabled">Disabled</a></li>
+      </ul>
+
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-success">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- CAROUSEL -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="aerial.jpg"
+           class="d-block w-100"
+           height="400"
+           style="object-fit: cover;">
+    </div>
+
+    <div class="carousel-item">
+      <img src="mikasa.png"
+           class="d-block w-100"
+           height="400"
+           style="object-fit: cover;">
+    </div>
+  </div>
+
+  <!-- BUTTON PREV -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <!-- BUTTON NEXT -->
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- TITLE -->
+<h2 class="text-center mt-3">Praktikum Bootstrap</h2>
+
+<!-- HERO / JUMBOTRON -->
+<div class="container py-4">
+  <div class="p-5 mb-4 bg-light rounded-3 text-center">
+    <div class="container-fluid py-5">
+      <h1 class="display-5 fw-bold">Selamat Datang di Web Kami!</h1>
+      <p class="col-md-8 fs-5 mx-auto">
+        Perusahaan itu sendiri adalah perusahaan yang sangat sukses. Kadang tidak suka
+        dengan pilihan kekinian? Adalah keinginan kita untuk menolak orang lain, sehingga kita
+        jatuh ke dalam kelemahan kebenaran.
+      </p>
+      <button class="btn btn-primary me-2">Klik Saya</button>
+      <button class="btn btn-secondary">Kunjungi Situs</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light">
+  <div class="container">
+    <div class="row text-center">
+      
+      <div class="col-md-6 py-3">
+        <h4>Kontak Kami</h4>
+        <p>Telepon <br> 0821-55048196</p>
+      </div>
+
+      <div class="col-md-6 py-3">
+        <h4>Alamat</h4>
+        <p>Jl. Anggrek, Geblagan, Tamantirto, Kec. Kasihan, Kabupaten Bantul, DIY 55183</p>
+      </div>
+
+      <div class="col-12 py-3">
+        <p>&copy; 2023</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
